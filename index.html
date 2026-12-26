@@ -160,3 +160,25 @@ nav {
     margin: auto;
     padding: 75px 25px;
 }
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    color: var(--dark);
+    font-size: 32px;
+    margin-bottom: 7px;
+}
+
+.section-heading p { color: var(--muted); }
+
+.section-heading h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background: var(--primary);
+    margin-top: 10px;
+    border-radius: 5px;
+}    
