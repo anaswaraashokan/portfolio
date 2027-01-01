@@ -258,3 +258,43 @@ nav {
     font-size: 13px;
     font-weight: 600;
 }    
+
+/* PROJECTS */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(290px,1fr));
+    gap: 22px;
+}
+
+.project-card {
+    border: 1px solid #e2e7f0;
+    border-radius: 12px;
+    padding: 25px;
+    background: white;
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 30px rgba(22,60,143,.1);
+}
+
+.project-number {
+    color: #8da8e6;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.project-card h3 {
+    color: var(--dark);
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.project-card p {
+    color: #667085;
+    font-size: 14px;
+    margin-bottom: 17px;
+}
